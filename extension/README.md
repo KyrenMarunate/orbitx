@@ -6,7 +6,7 @@ Popup extension in the ORBITx theme (navy `#1B2559`, orange `#FF7A00`, light bg 
 - On a **GitHub repo page** → shows that repo's tech stack (language breakdown with bars), stars/forks/language count.
 - On a **GitHub profile page** → shows the user's aggregate stack across their (non-forked) repos, plus repos/followers.
 - Anywhere else → friendly hint to open a GitHub tab.
-- **"Full Analysis on ORBITx ↗"** button → opens https://orbitx-indol.vercel.app/ (passes `?github=<username>` for context).
+- **"Full Analysis on ORBITx ↗"** button → opens the deployed website (passes `?github=<username>` for context).
 
 ## Preview server (no install needed)
 ```bash
